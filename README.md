@@ -4,7 +4,7 @@
   <h1 align="center">🎓 Repositorio Digital PSM 🏢</h1>
 
   <p align="center">
-    <strong>Plataforma inteligente y profesional diseñada para centralizar, preservar y difundir el conocimiento académico generado por la comunidad del <em>Politécnico Santiago Mariño</em>.</strong>
+    <strong>Plataforma diseñada para centralizar, preservar y difundir el conocimiento académico generado por la comunidad del <em>Politécnico Santiago Mariño</em>.</strong>
     <br />
     <em>Trabajo de Grado - Ingeniería de Sistemas</em>
   </p>
@@ -34,95 +34,135 @@
 ---
 
 ## Visión General
-Este sistema permite a los estudiantes registrar sus proyectos de grado, pasantías y trabajos de investigación en un entorno seguro y estético, facilitando la consulta mutua y elevando el estándar de excelencia universitaria.
+Este sistema permite a los estudiantes registrar sus proyectos de grado, pasantías y trabajos de investigación y consultar los de sus compañeros, con un proceso de revisión previo a la publicación.
 
 ## Stack Tecnológico
-- **Frontend Core:** React 18 con Vite para un desarrollo ultra-rápido.
-- **Estilizado Premium:** Tailwind CSS para una interfaz moderna, responsive y con soporte nativo de Modo Oscuro.
-- **Iconografía:** Lucide React para una guía visual clara y minimalista.
-- **Backend & Seguridad:** Supabase (PostgreSQL + Go/Rust Auth) para gestión de sesiones y almacenamiento de datos en tiempo real.
-- **Routing:** React Router v6 para una navegación fluida entre secciones.
+- **Frontend:** React 18 con Vite.
+- **Estilos:** Tailwind CSS, con diseño adaptable y modo oscuro.
+- **Iconos:** Lucide React.
+- **Backend:** Supabase (PostgreSQL y autenticación) para la gestión de sesiones y el almacenamiento de datos.
+- **Navegación:** React Router v6.
 
 ---
 
 ## Sistema Experto: El Índice de Relevancia Académica (IRA)
 
-El núcleo funcional y la innovación principal de esta arquitectura es el **Motor de Inferencia Experto**. Este motor se encarga de calcular matemáticamente el *IRA*, un algoritmo que jerarquiza autónomamente los proyectos basándose en un Modelo de Suma Ponderada (*Weighted Sum Model*).
+El componente central del sistema es el **motor de inferencia**, que calcula el *IRA*: un índice que ordena los proyectos mediante un modelo de suma ponderada (*Weighted Sum Model*).
 
-### La Fórmula Maestra
+### Fórmula
 ```math
 IRA = (Wt \times T) + (Wp \times P) + (Wv \times V) + (Ws \times S) + (Wk \times K)
 ```
 
 ### Ponderación de Variables
-Cada factor del proyecto es normalizado a una escala del 0 a 100 y multiplicado por su peso algorítmico asignado:
+Cada factor del proyecto es normalizado a una escala del 0 a 100 y multiplicado por su peso:
 
 - 📊 **( T ) Rigor (30%):** Basado en la jerarquía documental.
-- 📈 **( P ) Impacto (25%):** Heurística compensada basada en descargas (con alto peso) y visualizaciones.
+- 📈 **( P ) Impacto (25%):** Basado en descargas, con mayor peso, y en visualizaciones.
 - ⏳ **( V ) Recencia (15%):** Penalización estandarizada por años de antigüedad.
-- 🎓 **( S ) Afinidad (15%):** Evaluando el nivel de madurez académica según el semestre del responsable.
-- 🧠 **( K ) Coincidencia Semántica (15%):** Inteligencia basada en *Fuzzy Matching* sobre diccionarios técnicos especializados propios de cada carrera de ingeniería.
+- 🎓 **( S ) Afinidad (15%):** Según el semestre del responsable.
+- 🧠 **( K ) Coincidencia Semántica (15%):** Coincidencia aproximada (*fuzzy matching*) con diccionarios técnicos de cada carrera de ingeniería.
 
-*(Incluye penalizaciones Heurísticas de "Low-Effort" / Anti-Spam para descripciones vacías o poco profesionales)*.
+*El índice también penaliza las descripciones vacías o de bajo esfuerzo.*
 
 ---
 
 ## Características Principales
 
-### 1. Ecosistema de Autenticación Unificado
+### 1. Autenticación y roles
 - Gestión de roles (Estudiante / Administrador).
-- Perfiles de usuario reactivos en la barra de navegación.
+- Perfil del usuario visible en la barra de navegación.
 
-### 2. Motor de Exploración Inteligente
-- Ordenamiento y filtrado avanzado impulsado por el algoritmo **IRA**.
-- Búsqueda filtrada por Carrera, Semestre, Sede y Tipo de Proyecto.
-- Previsualización dinámica de tarjetas con metadatos y puntaje analítico incrustado.
+### 2. Exploración de proyectos
+- Ordenamiento de los proyectos según el **IRA**.
+- Filtros por carrera, semestre, sede y tipo de proyecto.
+- Tarjetas con los datos principales de cada proyecto y su puntaje.
 
-### 3. Visualización Inmersiva
-- Galería multimedia optimizada con sistema Lightbox (estilo Instagram).
-- Sección de archivos compacta y enfocada en descargas directas.
-- Adaptabilidad total: Centrado ergonómico en móviles y flujo de tarjetas en rejilla para desktop.
+### 3. Detalle de cada proyecto
+- Galería de imágenes con vista ampliada.
+- Sección de archivos con descarga directa.
+- Diseño adaptado a teléfono y escritorio.
 
-### 4. Moderación y Calidad 
-- Panel donde el Administrador valida y audita cada entrega antes de publicarse en la red general.
-- Clasificación visual e indicadores de advertencia impulsados por el motor de inferencia.
+### 4. Moderación
+- Panel en el que el administrador revisa y aprueba cada entrega antes de su publicación.
+- Indicadores de advertencia generados por el motor de inferencia.
 
 ---
 
-## Interfaz y Experiencia de Usuario (UI/UX)
+## Capturas
 
-<div align="center">
-  <b>1. Pantalla de Inicio y Dashboard</b><br><br>
-  <img src="public/screenshots/inicio.jpg" alt="Inicio" width="90%" height="480px" style="object-fit: cover; object-position: top; border-radius: 15px; box-shadow: 0px 4px 15px rgba(0,0,0,0.3);">
-</div>
-
-<br>
-
-<div align="center">
-  <b>2. Motor Experto en Acción</b><br><br>
-  <img src="public/screenshots/repositorios.jpg" alt="Repositorios y Scoring" width="90%" height="480px" style="object-fit: cover; object-position: top; border-radius: 15px; box-shadow: 0px 4px 15px rgba(0,0,0,0.3);">
-</div>
-
-<br>
-
-<div align="center">
-  <b>3. Ficha Técnica General</b><br><br>
-  <img src="public/screenshots/detalle1.jpg" alt="Ficha del Proyecto" width="90%" height="480px" style="object-fit: cover; object-position: top; border-radius: 15px; box-shadow: 0px 4px 15px rgba(0,0,0,0.3);">
-</div>
-
-<br>
-
-<div align="center">
-  <b>4. Anexos y Previsualización Funcional</b><br><br>
-  <img src="public/screenshots/detalle2.jpg" alt="Visualización de anexo" width="90%" height="480px" style="object-fit: cover; object-position: top; border-radius: 15px; box-shadow: 0px 4px 15px rgba(0,0,0,0.3);">
-</div>
+<table>
+  <tr>
+    <td width="50%"><img src="public/screenshots/inicio.jpg" alt="Pantalla de inicio" /></td>
+    <td width="50%"><img src="public/screenshots/repositorios.jpg" alt="Repositorio ordenado por el IRA" /></td>
+  </tr>
+  <tr>
+    <td align="center">Pantalla de inicio</td>
+    <td align="center">Repositorio ordenado por el IRA</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="public/screenshots/detalle1.jpg" alt="Ficha del proyecto" /></td>
+    <td width="50%"><img src="public/screenshots/detalle2.jpg" alt="Anexos del proyecto" /></td>
+  </tr>
+  <tr>
+    <td align="center">Ficha del proyecto</td>
+    <td align="center">Anexos y vista previa de archivos</td>
+  </tr>
+</table>
 
 ---
 
 ## Cualidades Técnicas
-- **Diseño Glassmorphism & Modo Oscuro:** Interfaz optimizada para reducir la fatiga visual.
-- **Arquitectura de Contexto:** Manejo ágil de sesiones mediante `AuthContext`.
-- **Componentización Sólida:** Creación de utilities puros en JavaScript (`expertSystem.js`) separando lógica pesada de las vistas en React.
+- **Diseño:** estilo *glassmorphism*, con modo claro y oscuro.
+- **Sesiones:** gestionadas de forma centralizada mediante `AuthContext`.
+- **Separación de la lógica:** el motor de inferencia vive en `expertSystem.js`, independiente de las vistas de React.
+
+## Estructura del proyecto
+
+<details>
+<summary><b>Ver estructura de carpetas</b></summary>
+
+```
+repositoriodigitalpsm/
+├── public/
+│   └── screenshots/            Capturas utilizadas en este documento
+├── src/
+│   ├── components/
+│   │   ├── home/               Secciones informativas de la página de inicio
+│   │   ├── layout/             Barra de navegación y pie de página
+│   │   └── repository/         Tarjeta de proyecto y formulario de carga
+│   ├── context/
+│   │   └── AuthContext.jsx     Sesión del usuario y control de roles
+│   ├── data/
+│   │   └── mockProjects.js     Proyectos de ejemplo
+│   ├── hooks/
+│   │   └── useTheme.js         Cambio entre modo claro y oscuro
+│   ├── lib/
+│   │   └── supabase.js         Conexión con Supabase
+│   ├── pages/                  Vistas de la aplicación: inicio, autenticación,
+│   │                           repositorio, detalle de proyecto, mis proyectos,
+│   │                           información y panel de administración
+│   ├── utils/
+│   │   └── expertSystem.js     Motor de inferencia y cálculo del IRA
+│   ├── App.jsx                 Rutas y composición general
+│   ├── main.jsx                Punto de entrada de la aplicación
+│   └── index.css               Estilos globales
+├── index.html
+├── package.json
+├── tailwind.config.js
+├── vercel.json
+└── vite.config.js
+```
+
+</details>
+
+---
+
+## Autor
+
+Desarrollado por **Sneider Araque**.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
 
 <div align="center">
   <br/>
