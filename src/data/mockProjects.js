@@ -17,7 +17,7 @@ export const mockProjects = [
     score: 98,
     status: "published",
     galeria: [
-      "https://i.ibb.co/pvN0psfY/rampa-principal.png", "https://i.ibb.co/WWFys7S8/entrada-principal-4.png", "https://i.ibb.co/W4kFbrSW/entrada-principal-3.png", "https://i.ibb.co/bj816pzv/entrada-principal-2.png", "https://i.ibb.co/CKyjkDhd/entrada-principal.png", "https://i.ibb.co/mVFmF3x3/mercado-municipal.png"
+      "/galeria/mercado-municipal/rampa-principal.webp", "/galeria/mercado-municipal/entrada-principal-4.webp", "https://i.ibb.co/W4kFbrSW/entrada-principal-3.png", "/galeria/mercado-municipal/entrada-principal-2.webp", "/galeria/mercado-municipal/entrada-principal.webp", "/galeria/mercado-municipal/mercado-municipal.webp"
     ],
     archivos: [
       { nombre: "Mercado Municipal Sofia Sanchez - Entrega Final.pdf", tipo: "pdf", peso: "43.5 MB", url: "https://drive.google.com/file/d/1CdzWc0luNly9yzsNwxW8-_T31UA85Qw1/view?usp=drivesdk" },
@@ -44,7 +44,7 @@ export const mockProjects = [
     status: "published",
     enlace_online: "https://simulacion-dig.vercel.app/",
     galeria: [
-      "https://i.ibb.co/s9KmZBGP/fuerza.jpg", "https://i.ibb.co/zWCcz6TC/aceleracion.jpg", "https://i.ibb.co/fGnGWJT9/energia-1.jpg", "https://i.ibb.co/35kbzXMz/velocidad.jpg", "https://i.ibb.co/ymC1HkHs/elongacion.jpg"
+      "/galeria/simulacion-oscilatorio/fuerza.jpg", "/galeria/simulacion-oscilatorio/aceleracion.jpg", "/galeria/simulacion-oscilatorio/energia-1.jpg", "/galeria/simulacion-oscilatorio/velocidad.jpg", "/galeria/simulacion-oscilatorio/elongacion.jpg"
     ],
     archivos: [
       { nombre: "simulacion-dig-sneider-araque.zip", tipo: "zip", peso: "259.1 KB", url: "https://drive.google.com/file/d/19yjQ3adIk5AT95njgipKoFU14eZqP4ij/view?usp=drivesdk" }
@@ -118,7 +118,7 @@ export const mockProjects = [
     score: 92,
     status: "published",
     galeria: [
-      "https://i.ibb.co/3ygBNCdB/IMG-20260409-WA0107.jpg", "https://i.ibb.co/BKFDvGZZ/IMG-20260409-WA0106.jpg", "https://i.ibb.co/YTNxWcqF/IMG-20260409-WA0108.jpg",
+      "/galeria/centro-convenciones/IMG-20260409-WA0107.jpg", "/galeria/centro-convenciones/IMG-20260409-WA0106.jpg", "/galeria/centro-convenciones/IMG-20260409-WA0108.jpg",
     ],
     archivos: [
       { nombre: "centro de convenciones.pdf", tipo: "pdf", peso: "34.4 MB", url: "https://drive.google.com/file/d/1iIUh3RuIZ2FYd_pnq19oQiSy-O90WoE7/view?usp=drivesdk" }
@@ -143,7 +143,7 @@ export const mockProjects = [
     score: 82,
     status: "published",
     galeria: [
-      "https://i.ibb.co/LDPmxF7x/Screenshot-20260409-165422-Drive-1.jpg", "https://i.ibb.co/21ZPjhRJ/IMG-20260409-WA0111.jpg", "https://i.ibb.co/RT1yQv0n/IMG-20260409-WA0110.jpg",
+      "/galeria/base-datos-inmuebles/Screenshot-20260409-165422-Drive-1.jpg", "/galeria/base-datos-inmuebles/IMG-20260409-WA0111.jpg", "/galeria/base-datos-inmuebles/IMG-20260409-WA0110.jpg",
     ],
     archivos: [
       { nombre: "centro de convenciones.pdf", tipo: "pdf", peso: "34.4 MB", url: "https://drive.google.com/file/d/1iIUh3RuIZ2FYd_pnq19oQiSy-O90WoE7/view?usp=drivesdk" }
