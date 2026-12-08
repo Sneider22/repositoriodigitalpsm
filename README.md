@@ -11,22 +11,22 @@
 
   <p align="center">
     <a href="https://reactjs.org/">
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="docs/badges/react.svg" alt="React" />
     </a>
     <a href="https://vitejs.dev/">
-      <img src="https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E" alt="Vite" />
+      <img src="docs/badges/vite.svg" alt="Vite" />
     </a>
         <a href="https://tailwindcss.com/">
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
+      <img src="docs/badges/tailwind-css.svg" alt="Tailwind" />
     </a>
     <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-      <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="docs/badges/javascript.svg" alt="JavaScript" />
     </a>
     <a href="https://supabase.com/">
-      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+      <img src="docs/badges/supabase.svg" alt="Supabase" />
     </a>
     <a href="https://www.postgresql.org/">
-      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="docs/badges/postgresql.svg" alt="PostgreSQL" />
     </a>
   </p>
 </div>
@@ -162,7 +162,7 @@ repositoriodigitalpsm/
 
 Desarrollado por **Sneider Araque**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
+[![GitHub](docs/badges/github-sneider22.svg)](https://github.com/Sneider22)
 
 <div align="center">
   <br/>
